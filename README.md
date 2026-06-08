@@ -1,0 +1,2 @@
+# for_research_learning
+研究で使用する技術を試す用に
